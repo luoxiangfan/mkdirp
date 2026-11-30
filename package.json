@@ -48,7 +48,7 @@
   },
   "homepage": "https://github.com/luoxiangfan/mkdirp#readme",
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",
     "unbuild": "^3.6.1"
